@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 2,
+  "branchId": "sdv-1.6.15-plus",
+  "minGameVersion": "1.6.15",
+  "maxGameVersion": "1.6.99",
+  "minSmapiVersion": "4.3.2",
+  "status": "active",
+  "updatedAt": "2026-12-28",
+  "noticeZh": "精选适配《星露谷物语》1.6.15+（要求 SMAPI 4.3.2+）的 5 套高口碑 Mod 合集。点击「去夸克网盘获取」后，请先点击「保存到网盘（转存）」再下载，软件会自动识别并一键安装。",
+  "noticeEn": "Five curated Stardew Valley 1.6.15+ mod packs (SMAPI 4.3.2+ recommended). Open the Quark Drive link, save to your drive first, then download the zip—Junimo Kit will detect and install it automatically.",
+  "packs": [
+    {
+      "id": "1.6-starter-qol",
+      "packVersion": "1.0.0",
+      "nameZh": "原版增强 · 新手联机实用包",
+      "nameEn": "Vanilla+ Starter & Co-op Pack",
+      "descZh": "保留原版剧情与画风，只补上最实用的信息提示、地图找人、洒水范围查看与按 F1 查资料功能，联机稳定不冲突。",
+      "descEn": "Keeps the vanilla look and balance while adding info overlays, NPC map locations, sprinkler ranges, and F1 lookup tools.",
+      "gameVersion": "1.6.15",
+      "minGameVersion": "1.6.15",
+      "maxGameVersion": "1.6.99",
+      "minSmapiVersion": "4.3.1",
+      "modCount": 10,
+      "sizeLabel": "2.1 MB",
+      "tagsZh": ["新手首选", "原版增强", "可联机"],
+      "tagsEn": ["Beginner", "Vanilla+", "Co-op"],
+      "provider": "quark",
+      "providerLabelZh": "去夸克网盘获取",
+      "providerLabelEn": "Open Quark Drive",
+      "shareUrl": "https://pan.quark.cn/s/7d85dfeaee23?pwd=wFmS",
+      "extractCode": "wFmS",
+      "expectedFileKeywords": ["原版增强", "新手联机"],
+      "highlightsZh": [
+        "显示每日运气、村民生日、经验进度与水里可见鱼",
+        "按 F1 万物皆可查，按 F2 查看洒水器与稻草人范围",
+        "自动开关栅栏门、畜牧待互动提示与游戏内待办清单"
+      ],
+      "highlightsEn": [
+        "Daily luck, birthdays, XP progress, and visible fish",
+        "Press F1 to lookup anything and F2 for sprinkler/scarecrow ranges",
+        "Automatic gates, animal care bubbles, and in-game to-do list"
+      ],
+      "authorNoteZh": "压缩包名：星露谷1.6-01原版增强-新手联机实用包.zip（无解压密码、无 .exe，下载后可自动识别导入）。",
+      "authorNoteEn": "Keep zip archives password-free and respect each mod author's redistribution permissions."
+    },
+    {
+      "id": "1.6-cozy-auto",
+      "packVersion": "1.0.0",
+      "nameZh": "赛博养老 · 自动化拖拉机爽玩包",
+      "nameEn": "Cozy Automation & Tractor Pack",
+      "descZh": "彻底解放双手：箱子自动酿酒加工、随身远程存取仓库、开拖拉机极速耕地清图、骷髅洞穴坐电梯与跳过钓鱼小游戏。",
+      "descEn": "Automate machines, access chests anywhere, drive a tractor, take the Skull Cavern elevator, and skip the fishing minigame.",
+      "gameVersion": "1.6.15",
+      "minGameVersion": "1.6.15",
+      "maxGameVersion": "1.6.99",
+      "minSmapiVersion": "4.3.1",
+      "modCount": 13,
+      "sizeLabel": "2.9 MB",
+      "tagsZh": ["赛博养老", "自动化", "拖拉机"],
+      "tagsEn": ["Relaxed", "Automation", "Tractor"],
+      "provider": "quark",
+      "providerLabelZh": "去夸克网盘获取",
+      "providerLabelEn": "Open Quark Drive",
+      "shareUrl": "https://pan.quark.cn/s/1694702bb084?pwd=kKxa",
+      "extractCode": "kKxa",
+      "expectedFileKeywords": ["自动化", "拖拉机", "赛博养老"],
+      "highlightsZh": [
+        "Automate 自动投料收货 + 随身箱子全图远程存取",
+        "Tractor Mod 拖拉机一键耕种、砍树、割草与清图",
+        "骷髅洞穴选层电梯 + 跳过钓鱼 + 48 格大背包与多戒指"
+      ],
+      "highlightsEn": [
+        "Automate machine chains and access chests from anywhere",
+        "Tractor Mod for fast farming, clearing, and harvesting",
+        "Skull Cavern elevator, skip fishing, bigger backpack, and more rings"
+      ],
+      "authorNoteZh": "压缩包名：星露谷1.6-02赛博养老-自动化拖拉机爽玩包.zip（无解压密码，已含 StardewHack 前置）。",
+      "authorNoteEn": "Includes StardewHack prerequisite; keep archives password-free."
+    },
+    {
+      "id": "1.6-medieval-visual",
+      "packVersion": "1.0.0",
+      "nameZh": "中世纪大地色 · 复古田园美化包",
+      "nameEn": "Medieval Earthy Visual Overhaul",
+      "descZh": "统一的低饱和度大地色护眼滤镜，搭配中世纪农场与小镇建筑、四季换装 NPC、Nyapu 治愈系立绘、Elle 萌系动物与复古羊皮纸 UI。",
+      "descEn": "Cohesive earthy palette, medieval farm and town buildings, seasonal cute outfits, Nyapu portraits, Elle's cute animals, and vintage UI.",
+      "gameVersion": "1.6.15",
+      "minGameVersion": "1.6.14",
+      "maxGameVersion": "1.6.99",
+      "minSmapiVersion": "4.1.10",
+      "modCount": 17,
+      "sizeLabel": "201.5 MB",
+      "tagsZh": ["中世纪", "大地色", "高颜值美化"],
+      "tagsEn": ["Medieval", "Earthy", "Visuals"],
+      "provider": "quark",
+      "providerLabelZh": "去夸克网盘获取",
+      "providerLabelEn": "Open Quark Drive",
+      "shareUrl": "https://pan.quark.cn/s/17ffc0d49e8e?pwd=fhhv",
+      "extractCode": "fhhv",
+      "expectedFileKeywords": ["中世纪", "大地色", "美化包"],
+      "highlightsZh": [
+        "DaisyNiko 大地色室内外重绘，久玩温柔护眼",
+        "中世纪农场建筑、复古鹈鹕镇、制造品与石板路成套统一",
+        "四季换装、Nyapu 精致立绘、Elle 萌宠动物与复古界面"
+      ],
+      "highlightsEn": [
+        "DaisyNiko earthy outdoor and interior recolors",
+        "Matching medieval buildings, town overhaul, craftables, and paths",
+        "Seasonal outfits, Nyapu portraits, Elle's animals, and vintage UI"
+      ],
+      "authorNoteZh": "压缩包名：星露谷1.6-03中世纪大地色-复古田园美化包.zip（已含 AT / FS / CP / GMCM 前置，不改动存档数据）。",
+      "authorNoteEn": "Includes AT, FS, CP, and GMCM prerequisites; safe for existing saves."
+    },
+    {
+      "id": "1.6-sve-world",
+      "packVersion": "1.0.0",
+      "nameZh": "SVE + 里奇赛德 + 东斯卡普 · 超大地图扩展包",
+      "nameEn": "SVE + RSV + East Scarp Mega Expansion",
+      "descZh": "一次集齐星露谷三大王牌地图扩展，体量扩大 3 倍以上，新增近百位 NPC、全新村庄、节日、鱼类与数百小时剧情。",
+      "descEn": "Combines Stardew Valley Expanded, Ridgeside Village, and East Scarp for hundreds of hours of new maps, NPCs, festivals, and stories.",
+      "gameVersion": "1.6.15",
+      "minGameVersion": "1.6.15",
+      "maxGameVersion": "1.6.99",
+      "minSmapiVersion": "4.3.2",
+      "modCount": 23,
+      "sizeLabel": "191.5 MB",
+      "tagsZh": ["SVE", "里奇赛德", "东斯卡普"],
+      "tagsEn": ["SVE", "RSV", "East Scarp"],
+      "provider": "quark",
+      "providerLabelZh": "去夸克网盘获取",
+      "providerLabelEn": "Open Quark Drive",
+      "shareUrl": "https://pan.quark.cn/s/34c602db58c6?pwd=DQFY",
+      "extractCode": "DQFY",
+      "expectedFileKeywords": ["SVE", "里奇赛德", "东斯卡普"],
+      "highlightsZh": [
+        "SVE 1.15.11 + 里奇赛德村 2.5.17 + 东斯卡普 3.0.10 三巨头全收录",
+        "已配齐 SpaceCore、FTM、Custom Companions 等全部底层前置",
+        "自带移速调整、大地图 NPC 定位与 CJB 传送，跑图不劝退"
+      ],
+      "highlightsEn": [
+        "Bundles SVE 1.15.11, Ridgeside Village 2.5.17, and East Scarp 3.0.10",
+        "Includes SpaceCore, FTM, Custom Companions, and all required frameworks",
+        "Comes with Movement Speed, NPC Map Locations, and CJB Cheats Menu"
+      ],
+      "authorNoteZh": "压缩包名：星露谷1.6-04SVE里奇赛德东斯卡普-超大地图扩展包.zip（建议新开存档体验；SVE/RSV 剧情汉化补丁可按需另配）。",
+      "authorNoteEn": "Recommended on a fresh save; optional Chinese translation patches can be added separately."
+    },
+    {
+      "id": "1.6-druid-rpg",
+      "packVersion": "1.0.0",
+      "nameZh": "德鲁伊变龙 + 剑与魔法 · 奇幻冒险包",
+      "nameEn": "Stardew Druid & Sword and Sorcery RPG Pack",
+      "descZh": "打破纯种田循环：体验德鲁伊自然魔法、变身巨龙飞行吐息与 Boss 战，搭配东斯卡普剑与魔法冒险者公会与悬赏任务。",
+      "descEn": "Play as a dragon-shapeshifting druid with custom spellcasting and bosses alongside East Scarp's Sword & Sorcery fantasy expansion.",
+      "gameVersion": "1.6.15",
+      "minGameVersion": "1.6.15",
+      "maxGameVersion": "1.6.99",
+      "minSmapiVersion": "4.3.2",
+      "modCount": 18,
+      "sizeLabel": "118.5 MB",
+      "tagsZh": ["德鲁伊变龙", "剑与魔法", "奇幻冒险"],
+      "tagsEn": ["Druid", "Sword & Sorcery", "RPG"],
+      "provider": "quark",
+      "providerLabelZh": "去夸克网盘获取",
+      "providerLabelEn": "Open Quark Drive",
+      "shareUrl": "https://pan.quark.cn/s/4dec0343cc59?pwd=At2T",
+      "extractCode": "At2T",
+      "expectedFileKeywords": ["德鲁伊", "剑与魔法", "奇幻冒险"],
+      "highlightsZh": [
+        "Stardew Druid 4.0.4：多系魔法学派、变身巨龙、召唤与 Boss 战",
+        "Sword and Sorcery 2.3.10 + 东斯卡普 + 可攻略女巫角色扩展",
+        "配套骷髅洞穴电梯、多戒指配装与 F1 查怪物掉落"
+      ],
+      "highlightsEn": [
+        "Stardew Druid 4.0.4 with spell schools, dragon form, companions, and bosses",
+        "Sword & Sorcery 2.3.10, East Scarp, and Romanceable Rasmodia",
+        "Paired with Skull Cavern Elevator, Wear More Rings, and Lookup Anything"
+      ],
+      "authorNoteZh": "压缩包名：星露谷1.6-05德鲁伊变龙剑与魔法-奇幻冒险包.zip（已含 SpaceCore/FTM/StardewHack 前置；剧情汉化可按需另配）。",
+      "authorNoteEn": "Includes SpaceCore, FTM, and StardewHack; optional translation patches can be added separately."
+    }
+  ]
+}

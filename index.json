@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-28",
+  "defaultBranchId": "sdv-1.6.15-plus",
+  "branches": [
+    {
+      "branchId": "sdv-1.6.15-plus",
+      "labelZh": "星露谷 1.6.15+（当前主流稳定版）",
+      "labelEn": "Stardew Valley 1.6.15+ (Current Stable)",
+      "status": "active",
+      "minGameVersion": "1.6.15",
+      "maxGameVersion": "1.6.99",
+      "recommendedGameVersion": "1.6.15",
+      "minSmapiVersion": "4.3.2",
+      "path": "v1.6/modlist.json",
+      "packCount": 5,
+      "updatedAt": "2026-12-28"
+    }
+  ]
+}

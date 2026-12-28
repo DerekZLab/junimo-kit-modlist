@@ -7,7 +7,7 @@
   "status": "active",
   "updatedAt": "2026-12-28",
   "noticeZh": "精选适配《星露谷物语》1.6.15+（要求 SMAPI 4.3.2+）的 5 套高口碑 Mod 合集。点击「去夸克网盘获取」后，请先点击「保存到网盘（转存）」再下载，软件会自动识别并一键安装。",
-  "noticeEn": "Five curated Stardew Valley 1.6.15+ mod packs (SMAPI 4.3.2+ recommended). Open the Quark Drive link, save to your drive first, then download the zip—Junimo Kit will detect and install it automatically.",
+  "noticeEn": "Five curated Stardew Valley 1.6.15+ mod packs (SMAPI 4.3.2+ recommended). Open the Quark Drive link, save to your drive first, then download the pack (.jkpack)—Junimo Kit will detect and install it automatically.",
   "packs": [
     {
       "id": "1.6-starter-qol",
@@ -20,6 +20,8 @@
       "minGameVersion": "1.6.15",
       "maxGameVersion": "1.6.99",
       "minSmapiVersion": "4.3.1",
+      "packFormatVersion": 1,
+      "minAppVersion": "0.1.0",
       "modCount": 10,
       "sizeLabel": "2.1 MB",
       "tagsZh": ["新手首选", "原版增强", "可联机"],
@@ -40,8 +42,8 @@
         "Press F1 to lookup anything and F2 for sprinkler/scarecrow ranges",
         "Automatic gates, animal care bubbles, and in-game to-do list"
       ],
-      "authorNoteZh": "压缩包名：星露谷1.6-01原版增强-新手联机实用包.zip（无解压密码、无 .exe，下载后可自动识别导入）。",
-      "authorNoteEn": "Keep zip archives password-free and respect each mod author's redistribution permissions."
+      "authorNoteZh": "专属包名：星露谷1.6-01原版增强-新手联机实用包.jkpack（下载后无需手动解压，在 Junimo Kit 内自动识别导入）。",
+      "authorNoteEn": "Distributed as an encrypted .jkpack archive; Junimo Kit detects and imports it automatically."
     },
     {
       "id": "1.6-cozy-auto",
@@ -54,6 +56,8 @@
       "minGameVersion": "1.6.15",
       "maxGameVersion": "1.6.99",
       "minSmapiVersion": "4.3.1",
+      "packFormatVersion": 1,
+      "minAppVersion": "0.1.0",
       "modCount": 13,
       "sizeLabel": "2.9 MB",
       "tagsZh": ["赛博养老", "自动化", "拖拉机"],
@@ -74,8 +78,8 @@
         "Tractor Mod for fast farming, clearing, and harvesting",
         "Skull Cavern elevator, skip fishing, bigger backpack, and more rings"
       ],
-      "authorNoteZh": "压缩包名：星露谷1.6-02赛博养老-自动化拖拉机爽玩包.zip（无解压密码，已含 StardewHack 前置）。",
-      "authorNoteEn": "Includes StardewHack prerequisite; keep archives password-free."
+      "authorNoteZh": "专属包名：星露谷1.6-02赛博养老-自动化拖拉机爽玩包.jkpack（下载后在 Junimo Kit 内自动识别导入，已含 StardewHack 前置）。",
+      "authorNoteEn": "Includes StardewHack prerequisite; distributed as a .jkpack archive."
     },
     {
       "id": "1.6-medieval-visual",
@@ -88,6 +92,8 @@
       "minGameVersion": "1.6.14",
       "maxGameVersion": "1.6.99",
       "minSmapiVersion": "4.1.10",
+      "packFormatVersion": 1,
+      "minAppVersion": "0.1.0",
       "modCount": 17,
       "sizeLabel": "201.5 MB",
       "tagsZh": ["中世纪", "大地色", "高颜值美化"],
@@ -108,7 +114,7 @@
         "Matching medieval buildings, town overhaul, craftables, and paths",
         "Seasonal outfits, Nyapu portraits, Elle's animals, and vintage UI"
       ],
-      "authorNoteZh": "压缩包名：星露谷1.6-03中世纪大地色-复古田园美化包.zip（已含 AT / FS / CP / GMCM 前置，不改动存档数据）。",
+      "authorNoteZh": "专属包名：星露谷1.6-03中世纪大地色-复古田园美化包.jkpack（下载后自动识别导入，已含 AT / FS / CP / GMCM 前置，不改动存档数据）。",
       "authorNoteEn": "Includes AT, FS, CP, and GMCM prerequisites; safe for existing saves."
     },
     {
@@ -122,6 +128,8 @@
       "minGameVersion": "1.6.15",
       "maxGameVersion": "1.6.99",
       "minSmapiVersion": "4.3.2",
+      "packFormatVersion": 1,
+      "minAppVersion": "0.1.0",
       "modCount": 23,
       "sizeLabel": "191.5 MB",
       "tagsZh": ["SVE", "里奇赛德", "东斯卡普"],
@@ -142,7 +150,7 @@
         "Includes SpaceCore, FTM, Custom Companions, and all required frameworks",
         "Comes with Movement Speed, NPC Map Locations, and CJB Cheats Menu"
       ],
-      "authorNoteZh": "压缩包名：星露谷1.6-04SVE里奇赛德东斯卡普-超大地图扩展包.zip（建议新开存档体验；SVE/RSV 剧情汉化补丁可按需另配）。",
+      "authorNoteZh": "专属包名：星露谷1.6-04SVE里奇赛德东斯卡普-超大地图扩展包.jkpack（建议新开存档体验；SVE/RSV 剧情汉化补丁可按需另配）。",
       "authorNoteEn": "Recommended on a fresh save; optional Chinese translation patches can be added separately."
     },
     {
@@ -156,6 +164,8 @@
       "minGameVersion": "1.6.15",
       "maxGameVersion": "1.6.99",
       "minSmapiVersion": "4.3.2",
+      "packFormatVersion": 1,
+      "minAppVersion": "0.1.0",
       "modCount": 18,
       "sizeLabel": "118.5 MB",
       "tagsZh": ["德鲁伊变龙", "剑与魔法", "奇幻冒险"],
@@ -176,7 +186,7 @@
         "Sword & Sorcery 2.3.10, East Scarp, and Romanceable Rasmodia",
         "Paired with Skull Cavern Elevator, Wear More Rings, and Lookup Anything"
       ],
-      "authorNoteZh": "压缩包名：星露谷1.6-05德鲁伊变龙剑与魔法-奇幻冒险包.zip（已含 SpaceCore/FTM/StardewHack 前置；剧情汉化可按需另配）。",
+      "authorNoteZh": "专属包名：星露谷1.6-05德鲁伊变龙剑与魔法-奇幻冒险包.jkpack（已含 SpaceCore/FTM/StardewHack 前置；剧情汉化可按需另配）。",
       "authorNoteEn": "Includes SpaceCore, FTM, and StardewHack; optional translation patches can be added separately."
     }
   ]
